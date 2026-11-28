@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b101b">
+  <title>Экспресс-курс по кибербезопасности</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <main>
+    <section id="intro" class="intro" aria-label="Первый урок">
+      <img src="./3b09bef8-76f0-4cf5-a59e-e5b5116f74fd.jpg" width="957" height="1280" alt="Плакат с гориллой">
+      <noscript><p>Включи JavaScript в браузере, чтобы пройти урок.</p></noscript>
+    </section>
+
+    <section id="lesson" class="stage" aria-labelledby="lesson-title" hidden>
+      <article class="card">
+        <span class="pixels" aria-hidden="true"></span>
+        <h1 id="lesson-title" tabindex="-1">Урок №2</h1>
+        <p class="lead">Не нажимай на подозрительные кнопки и ссылки</p>
+        <p>Одно необдуманное нажатие может привести к потере денег</p>
+        <p class="note">Это учебная симуляция. Реальных списаний не произошло</p>
+        <div class="progress">
+          <div class="progress-label"><span>Прогресс</span><strong aria-hidden="true">100%</strong></div>
+          <progress aria-label="Прогресс обучения" value="100" max="100">100%</progress>
+        </div>
+        <button id="finish" type="button">Завершить обучение</button>
+      </article>
+    </section>
+
+    <section id="results" class="stage" aria-labelledby="results-title" hidden>
+      <article class="card">
+        <span class="pixels" aria-hidden="true"></span>
+        <h1 id="results-title" tabindex="-1">Поздравляем!</h1>
+        <p class="lead">Ты прошёл экспресс-курс по кибербезопасности</p>
+        <dl class="stats">
+          <div><dt>Получено PRP</dt><dd>0</dd></div>
+          <div><dt>Получено опыта</dt><dd>+100</dd></div>
+          <div><dt>Уровень цифровой грамотности</dt><dd>повышен</dd></div>
+        </dl>
+        <p class="note">Это неофициальный студенческий розыгрыш. Сайт не собирал никакие данные.</p>
+      </article>
+    </section>
+  </main>
+
+  <img id="payment-notice" class="notification" src="./notification.png" width="2126" height="740" alt="Учебное уведомление о покупке">
+  <audio id="payment-sound" src="./payment_succes.mp3" preload="auto"></audio>
+
+  <dialog id="reveal" class="card" aria-labelledby="reveal-title" aria-describedby="reveal-description">
+    <span class="pixels" aria-hidden="true"></span>
+    <h2 id="reveal-title">Урок №1 пройден</h2>
+    <p id="reveal-description">Ты только что познакомился с социальной инженерией на практике</p>
+    <div class="progress">
+      <div class="progress-label"><span>Прогресс</span><strong aria-hidden="true">50%</strong></div>
+      <progress aria-label="Прогресс обучения" value="50" max="100">50%</progress>
+    </div>
+    <button id="next" type="button" autofocus>Перейти к уроку №2 →</button>
+  </dialog>
+</body>
+</html>
