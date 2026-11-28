@@ -5,16 +5,15 @@ const reveal = document.querySelector('#reveal');
 const lesson = document.querySelector('#lesson');
 const results = document.querySelector('#results');
 
-const goatCounterEndpoint = ''; // Адрес /count из кабинета GoatCounter.
+const goatCounterEndpoint = 'https://school21scamqr.goatcounter.com/count';
 const recordedCounts = new Set();
 
-function recordCount(path, event = false) {
+function recordCount(path) {
   if (!goatCounterEndpoint || recordedCounts.has(path)) return;
   recordedCounts.add(path);
 
   const url = new URL(goatCounterEndpoint);
-  url.search = new URLSearchParams({ p: path, ns: '1' });
-  if (event) url.searchParams.set('e', '1');
+  url.search = new URLSearchParams({ p: path, e: '1', ns: '1' });
 
   window.fetch(url, {
     mode: 'no-cors',
@@ -27,14 +26,14 @@ function recordCount(path, event = false) {
   });
 }
 
-recordCount('/');
+recordCount('page_view');
 
 // Дать две секунды на просмотр уже загруженного плаката.
 const poster = intro.querySelector('img');
 function scheduleReveal() {
   window.setTimeout(() => {
     reveal.showModal();
-    recordCount('lesson_1', true);
+    recordCount('lesson_1');
   }, 2000);
 }
 
@@ -68,7 +67,7 @@ document.querySelector('#next').addEventListener('click', () => {
   const notice = document.querySelector('#payment-notice');
   notice.classList.add('is-visible');
   window.setTimeout(() => notice.classList.remove('is-visible'), 2150);
-  recordCount('lesson_2', true);
+  recordCount('lesson_2');
 }, { once: true });
 reveal.addEventListener('cancel', (event) => {
   event.preventDefault();
@@ -76,5 +75,5 @@ reveal.addEventListener('cancel', (event) => {
 });
 document.querySelector('#finish').addEventListener('click', () => {
   showStage(lesson, results);
-  recordCount('completed', true);
+  recordCount('completed');
 });
