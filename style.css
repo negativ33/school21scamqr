@@ -163,24 +163,14 @@ dt { color: var(--muted); }
 dd { margin: 0; font-weight: 750; }
 .note { margin: 0; font-size: .875rem; }
 
-.analytics-consent { margin-top: 1rem; }
-.intro .analytics-consent {
-  position: absolute;
-  inset: auto 1rem max(1rem, env(safe-area-inset-bottom));
-  max-width: 32rem;
-  margin-inline: auto;
-  padding: 1rem;
-  border: 1px solid var(--line);
-  border-radius: 1rem;
-  background: var(--surface);
+.analytics-note {
+  padding: .75rem 1rem max(.75rem, env(safe-area-inset-bottom));
+  color: var(--muted);
+  font-size: .875rem;
+  text-align: center;
 }
 
-.analytics-consent div {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
-  gap: .5rem;
-  margin-top: .75rem;
-}
+.analytics-note a { color: var(--accent); }
 
 .notification {
   position: fixed;

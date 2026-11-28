@@ -13,13 +13,6 @@
     <section id="intro" class="intro" aria-label="Первый урок">
       <img src="./3b09bef8-76f0-4cf5-a59e-e5b5116f74fd.jpg" width="957" height="1280" alt="Плакат с гориллой">
       <noscript><p>Включи JavaScript в браузере, чтобы пройти урок.</p></noscript>
-      <section id="analytics-consent" class="analytics-consent" aria-label="Согласие на аналитику" hidden>
-        <p class="note">С твоего согласия Яндекс Метрика учтёт, какие этапы урока ты прошёл. Метрика может обработать технические данные браузера и использовать cookies.</p>
-        <div>
-          <button id="analytics-allow" type="button">Разрешить</button>
-          <button id="analytics-decline" type="button">Отказаться</button>
-        </div>
-      </section>
     </section>
 
     <section id="lesson" class="stage" aria-labelledby="lesson-title" hidden>
@@ -51,6 +44,10 @@
       </article>
     </section>
   </main>
+  <footer class="analytics-note">
+    При включённой аналитике GoatCounter считает загрузки страницы и этапы урока без cookies и идентификаторов посетителей.
+    <a href="https://www.goatcounter.com/help/privacy" rel="noreferrer">О конфиденциальности</a>
+  </footer>
 
   <img id="payment-notice" class="notification" src="./notification.png" width="2126" height="740" alt="Учебное уведомление о покупке">
   <audio id="payment-sound" src="./payment_succes.mp3" preload="auto"></audio>
