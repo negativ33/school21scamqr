@@ -27,13 +27,13 @@ async function recordCount(path) {
   }
 }
 
-// Дать две секунды на просмотр уже загруженного плаката.
+// Дать одну секунду на просмотр уже загруженного плаката.
 const poster = intro.querySelector('img');
 function scheduleReveal() {
   window.setTimeout(() => {
     reveal.showModal();
     recordCount('lesson_1');
-  }, 2000);
+  }, 1000);
 }
 
 if (poster.complete) {
