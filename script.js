@@ -33,7 +33,7 @@ function scheduleReveal() {
   window.setTimeout(() => {
     reveal.showModal();
     recordCount('lesson_1');
-  }, 700);
+  }, 1000);
 }
 
 if (poster.complete) {
